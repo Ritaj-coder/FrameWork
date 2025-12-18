@@ -1,0 +1,34 @@
+
+/* body {
+    background-color: #1abc9c;
+   
+} */
+
+.home {
+   background-color: #1abc9c;
+  min-height: calc(100vh - 100px);
+     display: flex;
+  justify-content: center;
+  align-items: center;
+
+ 
+}
+
+.star-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.star-divider .line {
+  width: 100px;
+  height: 10px;
+  background-color: white;
+}
+
+.star-divider i {
+  color: white;
+  font-size: 20px;
+}

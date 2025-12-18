@@ -1,0 +1,25 @@
+
+.about {
+     min-height: 80vh;
+    padding-top: 100px;
+  background-color: #1abc9c;
+}
+
+.star-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.star-divider .line {
+  width: 100px;
+  height: 5px;
+  background-color: white;
+}
+
+.star-divider i {
+  color: white;
+  font-size: 20px;
+}

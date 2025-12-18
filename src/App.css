@@ -1,0 +1,25 @@
+
+.navbar {
+  background-color: #2c3e50;
+  padding: 40px;
+}
+
+.nav-item .nav-link {
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-item .nav-link.active-link {
+  background-color: #1abc9c;
+}
+.home {
+   min-height: 80vh;
+  padding-top: 100px; 
+     display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-page {
+  text-align: center;
+}
